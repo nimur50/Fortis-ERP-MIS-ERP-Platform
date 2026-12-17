@@ -43,9 +43,9 @@
 
 `Business Process Analysis` `ERP Implementation` `User Training` `SQL` `Stored Procedures` `MIS Reporting`
 
+##Admin Dashbord
+![Fortis ERP Admin Dashboard](dashboard.png).
 
-![Fortis ERP Admin Dashboard](dashboard.png)
-##-------------------------
+##Module Dashbord
 
---------------
 ![Fortis ERP Module View](module.png)
