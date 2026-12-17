@@ -7,6 +7,9 @@
 ## 📸 Screenshots
 
 ![Fortis ERP Admin Dashboard](dashboard.png)
+##-------------------------
+
+--------------
 ![Fortis ERP Module View](module.png)
 ---
 
