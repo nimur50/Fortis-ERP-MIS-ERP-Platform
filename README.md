@@ -6,11 +6,7 @@
 
 ## 📸 Screenshots
 
-![Fortis ERP Admin Dashboard](dashboard.png)
-##-------------------------
 
---------------
-![Fortis ERP Module View](module.png)
 ---
 
 ## 🧩 Key Modules
@@ -42,9 +38,14 @@
 - **Implementation:** Implemented the ERP.
 - **SQL Reporting:** Built reports using SQL stored procedures.
 - **Management Reporting:** Sent daily and weekly reports to management.
-
 ---
-
 ## 🧠 Skills Applied
 
 `Business Process Analysis` `ERP Implementation` `User Training` `SQL` `Stored Procedures` `MIS Reporting`
+
+
+![Fortis ERP Admin Dashboard](dashboard.png)
+##-------------------------
+
+--------------
+![Fortis ERP Module View](module.png)
