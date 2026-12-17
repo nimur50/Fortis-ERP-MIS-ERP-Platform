@@ -6,12 +6,8 @@
 
 ## 📸 Screenshots
 
-### Admin Dashboard
-![Fortis ERP Admin Dashboard](images/dashboard.png)
-
-### Module View
-![Fortis ERP Module View](images/module.png)
-
+![Fortis ERP Admin Dashboard](dashboard.png)
+![Fortis ERP Module View](module.png)
 ---
 
 ## 🧩 Key Modules
